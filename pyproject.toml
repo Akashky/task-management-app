@@ -7,7 +7,12 @@ authors = [
     { name = "Akash Yadav", email = "akashkumaryadav.codesmasher@gmail.com" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "fastapi[standard]>=0.168.0",
+    "psycopg[binary]>=3.2",
+    "pydantic-settings>=2.16.4",
+    "sqlalchemy>=2.1.10",
+]
 
 [project.scripts]
 task-management-app = "task_management_app:main"
